@@ -2,7 +2,16 @@ The purpose of our REST APIs is to have a place that can keep track of a user's 
 
 ### POST API
 ```
-https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY
+stored.forEach((key, value) async {
+          id = value;
+          final response = await http.get(Uri.parse(
+              'https://api.nal.usda.gov/fdc/v1/foods/search?query=' +
+                  id +
+                  '&pageSize=2&api_key=zoLDtB28FubnioDyjhhrgpp2rmkZAnHmf2G3QXVP'));
+          Welcome welcome = new Welcome.fromJson(json.decode(response.body));
+          WelcomeFoods obj = welcome.foods![0]!;
+          _saved.add(obj);
+        });
 ```
 
 ### GET API
