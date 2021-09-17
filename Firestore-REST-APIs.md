@@ -9,6 +9,6 @@ The purpose of our REST APIs is to have a place that can keep track of a user's 
 ```
 Check if shopping list exists
 Iterate through JSON file
-GET ?query=BARCODE_ID for each document
+GET ?query=FDC_ID for each document
 Add to _saved 
 ```
