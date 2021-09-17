@@ -12,5 +12,6 @@ GET querySnapshot.docs from collection "users"
 Identify user through email
 Iterate through JSON file of shopping list
 GET ?query=FDC_ID from each document
+Identify specific food and its nutritional information
 Add to _saved 
 ```
