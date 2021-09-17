@@ -10,7 +10,7 @@ The purpose of our REST APIs is to have a place that can keep track of a user's 
 Check if shopping list exists
 GET querySnapshot.docs from collection "users"
 Identify user through email
-Iterate through JSON file
+Iterate through JSON file of shopping list
 GET ?query=FDC_ID from each document
 Add to _saved 
 ```
